@@ -1,7 +1,7 @@
 # Designdokument: Reactor // twin ring – nytt UI för Female Prompt Generator
 
 **Datum:** 2026-12-18
-**Status:** Utkast, väntar på godkännande
+**Status:** Beslut fattade 2026-12-18 (se §12)
 **Mockup:** https://claude.ai/artifact/Kw3BwncN38WpwD6yzDGwA2 (artboards *TwinBlueprint* och *TwinAmber*, interaktiva)
 **Gäller:** UI-lagret i Female Prompt Generator (Flux Krea), "Aurora Baseline" 1.0.0
 
@@ -34,7 +34,7 @@ Det nya UI:t samlar allt på en skärm. Prompten blir ett centralt nav (CORE), o
 
 ## 3. Begränsningar
 
-- **Bygget görs i ett separat repo**, inte i det här. Det här repot ändras inte; det här dokumentet är det enda som läggs till här.
+- **Bygget görs i ett separat repo**, `Astraltrance-Granular-Female-Portrait-Prompt-Generator-V2`, inte i det här. Det här repot ändras inte; det här dokumentet är det enda som läggs till här.
 - Befintliga `generator.js`, `data-loader.js` och `data/*.json` återanvänds oförändrade. UI-lagret (`index.html`, `ui.js`, `css/style.css`) ersätts.
 - Statisk sida som i dag (GitHub Pages), inget byggsteg krävs.
 - Typsnitt: Orbitron, Share Tech Mono, Rajdhani (Google Fonts eller lokalt i det nya repot).
@@ -164,7 +164,7 @@ Enklast är att behålla `name`/`value` på radioknapparna och styla dem som seg
 - Varje genererad prompt läggs överst i loggen med tid och kort utdrag.
 - Batchkörning lägger alla prompter i loggen (i stället för bara i promptrutan).
 - Klick på en post lägger tillbaka den prompten i navet.
-- Loggen sparas i `localStorage`, högst 50 poster (äldsta faller bort).
+- Loggen sparas i `localStorage`, högst 1000 poster (äldsta faller bort).
 - Exportera hela batchen: Download .txt tar loggens batch när den senaste körningen var en batch.
 
 ## 10. Tillstånd och kantfall
@@ -182,12 +182,12 @@ Enklast är att behålla `name`/`value` på radioknapparna och styla dem som seg
 - **900–1279 px:** ringar och ekrar döljs, navet överst, modulerna i två kolumner under.
 - **< 900 px:** en kolumn: navet först, sedan modulerna i ordningen A0, A1, A2, B1, B2, P, B3.
 
-## 12. Öppna frågor
+## 12. Beslut
 
-1. **Monologue-terminalen** (påskägget i dagens `index.html`): behålla, flytta till statusraden, eller ta bort?
-2. Ska andra teman än Blueprint och Amber finnas kvar i väljaren, eller ska väljaren förenklas?
-3. Gränser för loggen (50 poster) och om den ska sparas mellan besök.
-4. Namn och plats för det nya repot.
+1. **Monologue-terminalen** behålls: knappen, texten och skrivanimationen fungerar som i dag, men stylas i aktivt tema.
+2. **Alla åtta teman** finns kvar i temaväljaren: Auto, Day, Night, Amber, Red, Green, Blueprint, Neon.
+3. **Loggen** sparas mellan besök i `localStorage`, högst 1000 poster.
+4. **Nytt repo:** `Astraltrance-Granular-Female-Portrait-Prompt-Generator-V2`.
 
 ## 13. Till den som bygger
 
