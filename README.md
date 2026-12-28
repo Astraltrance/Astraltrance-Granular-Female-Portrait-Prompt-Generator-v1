@@ -116,3 +116,7 @@ Each file contributes to a specific category of descriptive or visual detail in 
 ---
 
 **Aurora Baseline** is now considered the master production version for Flux/Krea-based image prompt generation.
+
+## Content
+
+All prompts describe fictional adult women. `tests/safety.test.mjs` checks this on every push.
